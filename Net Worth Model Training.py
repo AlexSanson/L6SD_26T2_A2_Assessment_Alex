@@ -28,8 +28,8 @@ MODEL_FILE_NAME = "best_net_worth_model.pkl"
 SCALER_FILE_NAME = "net_worth_scaler.pkl"
 
 DISPLAY_GRAPH = 0 # 1 = Display || 0 = Hide feature graphs
-DISPLAY_PERFORMANCE = 1 # 1 = Display || 0 = Hide model performance graph
-DUMP = 0 # 1 = Dump model and scaler || 0 = Don't dump
+DISPLAY_PERFORMANCE = 0 # 1 = Display || 0 = Hide model performance graph
+DUMP = 1 # 1 = Dump model and scaler || 0 = Don't dump
 
 
 def load_dataset(file_path):
